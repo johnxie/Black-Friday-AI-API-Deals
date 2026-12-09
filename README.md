@@ -68,7 +68,7 @@ After you test models, ship a hosted app from a prompt. This row is workspace so
 
 | Product | What you ship | Deal |
 |---|---|---|
-| [Taskade](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app you can host—a CRM, client portal, booking page, or invoice tracker. Taskade EVE is the agent in the workspace. | Code **CYBER**: 30% off the first invoice on a yearly plan for new subscribers through December 31, 2026. Type **CYBER** on the payment page at checkout. Yearly plans qualify; Max monthly qualifies. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. |
+| [Taskade](https://www.taskade.com/pricing) | Taskade Genesis turns one prompt into a working app you can host: a CRM, client portal, booking page, or invoice tracker. Taskade EVE is the agent in the workspace. | Code **CYBER**: 30% off the first year of a yearly plan for new subscribers through December 31, 2026. Type **CYBER** on the payment page at checkout. Yearly plans qualify. |
 
 ## Quick start
 
